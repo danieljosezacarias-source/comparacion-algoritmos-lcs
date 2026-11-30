@@ -1,0 +1,20 @@
+test_examples (test_lcs.TestLCS.test_examples) ... ok
+test_exhaustive (test_lcs.TestLCS.test_exhaustive) ... ok
+test_random (test_lcs.TestLCS.test_random) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.128s
+
+OK
+R5
+R10
+R15
+R20
+R50
+R100
+R1000
+I5
+I10
+I15
+I100
+I1000
